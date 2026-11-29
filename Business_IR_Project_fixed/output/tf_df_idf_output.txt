@@ -1,0 +1,143 @@
+Raw TF Matrix
+Term                  d1        d2        d3        d4        d5        d6        d7        d8        d9       d10
+and                    0         0         0         1         0         0         0         1         0         0
+business               0         0         0         0         0         1         0         1         0         1
+customer               1         2         0         1         2         0         1         0         1         2
+design                 0         0         0         0         0         0         0         0         1         0
+development            0         0         0         0         0         0         1         0         1         0
+drives                 0         0         0         0         1         0         0         0         0         0
+feedback               0         0         0         0         0         0         1         0         0         0
+growth                 0         0         1         0         1         0         1         1         0         0
+identifies             0         0         0         1         0         0         0         0         0         0
+improves               0         1         1         0         1         0         1         0         1         1
+market                 0         0         0         1         0         1         0         1         0         1
+needs                  0         0         0         1         0         0         0         0         0         0
+operations             0         0         0         0         0         0         0         0         0         1
+performance            0         0         0         0         0         0         0         1         0         0
+product                0         0         0         0         0         0         1         0         2         0
+reflects               0         0         0         0         0         0         0         1         0         0
+research               0         0         0         1         0         1         0         1         0         1
+revenue                0         0         1         0         0         0         0         0         0         0
+sales                  0         0         1         0         2         0         1         2         0         0
+satisfaction           0         1         0         0         0         0         0         0         1         1
+service                1         1         0         0         2         0         0         0         0         1
+strategy               0         0         1         0         0         1         0         0         0         1
+supports               0         0         0         0         0         1         0         0         0         0
+through                0         0         0         0         0         0         1         0         0         0
+trends                 0         0         0         1         0         0         0         1         0         0
+
+Weighted TF Matrix (1 + log10(TF))
+Term                  d1        d2        d3        d4        d5        d6        d7        d8        d9       d10
+and                    0         0         0    1.0000         0         0         0    1.0000         0         0
+business               0         0         0         0         0    1.0000         0    1.0000         0    1.0000
+customer          1.0000    1.3010         0    1.0000    1.3010         0    1.0000         0    1.0000    1.3010
+design                 0         0         0         0         0         0         0         0    1.0000         0
+development            0         0         0         0         0         0    1.0000         0    1.0000         0
+drives                 0         0         0         0    1.0000         0         0         0         0         0
+feedback               0         0         0         0         0         0    1.0000         0         0         0
+growth                 0         0    1.0000         0    1.0000         0    1.0000    1.0000         0         0
+identifies             0         0         0    1.0000         0         0         0         0         0         0
+improves               0    1.0000    1.0000         0    1.0000         0    1.0000         0    1.0000    1.0000
+market                 0         0         0    1.0000         0    1.0000         0    1.0000         0    1.0000
+needs                  0         0         0    1.0000         0         0         0         0         0         0
+operations             0         0         0         0         0         0         0         0         0    1.0000
+performance            0         0         0         0         0         0         0    1.0000         0         0
+product                0         0         0         0         0         0    1.0000         0    1.3010         0
+reflects               0         0         0         0         0         0         0    1.0000         0         0
+research               0         0         0    1.0000         0    1.0000         0    1.0000         0    1.0000
+revenue                0         0    1.0000         0         0         0         0         0         0         0
+sales                  0         0    1.0000         0    1.3010         0    1.0000    1.3010         0         0
+satisfaction           0    1.0000         0         0         0         0         0         0    1.0000    1.0000
+service           1.0000    1.0000         0         0    1.3010         0         0         0         0    1.0000
+strategy               0         0    1.0000         0         0    1.0000         0         0         0    1.0000
+supports               0         0         0         0         0    1.0000         0         0         0         0
+through                0         0         0         0         0         0    1.0000         0         0         0
+trends                 0         0         0    1.0000         0         0         0    1.0000         0         0
+
+DF and IDF (IDF = log10(N / DF), N = 10)
+Term             DF       IDF
+and               2    0.6990
+business          3    0.5229
+customer          7    0.1549
+design            1    1.0000
+development       2    0.6990
+drives            1    1.0000
+feedback          1    1.0000
+growth            4    0.3979
+identifies        1    1.0000
+improves          6    0.2218
+market            4    0.3979
+needs             1    1.0000
+operations        1    1.0000
+performance       1    1.0000
+product           2    0.6990
+reflects          1    1.0000
+research          4    0.3979
+revenue           1    1.0000
+sales             4    0.3979
+satisfaction      3    0.5229
+service           4    0.3979
+strategy          3    0.5229
+supports          1    1.0000
+through           1    1.0000
+trends            2    0.6990
+
+TF-IDF Matrix (weighted TF * IDF)
+Term                  d1        d2        d3        d4        d5        d6        d7        d8        d9       d10
+and                    0         0         0    0.6990         0         0         0    0.6990         0         0
+business               0         0         0         0         0    0.5229         0    0.5229         0    0.5229
+customer          0.1549    0.2015         0    0.1549    0.2015         0    0.1549         0    0.1549    0.2015
+design                 0         0         0         0         0         0         0         0    1.0000         0
+development            0         0         0         0         0         0    0.6990         0    0.6990         0
+drives                 0         0         0         0    1.0000         0         0         0         0         0
+feedback               0         0         0         0         0         0    1.0000         0         0         0
+growth                 0         0    0.3979         0    0.3979         0    0.3979    0.3979         0         0
+identifies             0         0         0    1.0000         0         0         0         0         0         0
+improves               0    0.2218    0.2218         0    0.2218         0    0.2218         0    0.2218    0.2218
+market                 0         0         0    0.3979         0    0.3979         0    0.3979         0    0.3979
+needs                  0         0         0    1.0000         0         0         0         0         0         0
+operations             0         0         0         0         0         0         0         0         0    1.0000
+performance            0         0         0         0         0         0         0    1.0000         0         0
+product                0         0         0         0         0         0    0.6990         0    0.9094         0
+reflects               0         0         0         0         0         0         0    1.0000         0         0
+research               0         0         0    0.3979         0    0.3979         0    0.3979         0    0.3979
+revenue                0         0    1.0000         0         0         0         0         0         0         0
+sales                  0         0    0.3979         0    0.5177         0    0.3979    0.5177         0         0
+satisfaction           0    0.5229         0         0         0         0         0         0    0.5229    0.5229
+service           0.3979    0.3979         0         0    0.5177         0         0         0         0    0.3979
+strategy               0         0    0.5229         0         0    0.5229         0         0         0    0.5229
+supports               0         0         0         0         0    1.0000         0         0         0         0
+through                0         0         0         0         0         0    1.0000         0         0         0
+trends                 0         0         0    0.6990         0         0         0    0.6990         0         0
+
+Document Length (sqrt of the sum of squared TF-IDF)
+        d1        d2        d3        d4        d5        d6        d7        d8        d9       d10
+    0.4270    0.7222    1.2804    1.8215    1.3358    1.3651    1.8350    1.9984    1.6316    1.5444
+
+Normalized TF-IDF Matrix (TF-IDF / length)
+Term                  d1        d2        d3        d4        d5        d6        d7        d8        d9       d10
+and                    0         0         0    0.3837         0         0         0    0.3498         0         0
+business               0         0         0         0         0    0.3830         0    0.2616         0    0.3386
+customer          0.3627    0.2790         0    0.0850    0.1509         0    0.0844         0    0.0949    0.1305
+design                 0         0         0         0         0         0         0         0    0.6129         0
+development            0         0         0         0         0         0    0.3809         0    0.4284         0
+drives                 0         0         0         0    0.7486         0         0         0         0         0
+feedback               0         0         0         0         0         0    0.5450         0         0         0
+growth                 0         0    0.3108         0    0.2979         0    0.2169    0.1991         0         0
+identifies             0         0         0    0.5490         0         0         0         0         0         0
+improves               0    0.3072    0.1733         0    0.1661         0    0.1209         0    0.1360    0.1436
+market                 0         0         0    0.2185         0    0.2915         0    0.1991         0    0.2577
+needs                  0         0         0    0.5490         0         0         0         0         0         0
+operations             0         0         0         0         0         0         0         0         0    0.6475
+performance            0         0         0         0         0         0         0    0.5004         0         0
+product                0         0         0         0         0         0    0.3809         0    0.5574         0
+reflects               0         0         0         0         0         0         0    0.5004         0         0
+research               0         0         0    0.2185         0    0.2915         0    0.1991         0    0.2577
+revenue                0         0    0.7810         0         0         0         0         0         0         0
+sales                  0         0    0.3108         0    0.3876         0    0.2169    0.2591         0         0
+satisfaction           0    0.7240         0         0         0         0         0         0    0.3205    0.3386
+service           0.9319    0.5510         0         0    0.3876         0         0         0         0    0.2577
+strategy               0         0    0.4084         0         0    0.3830         0         0         0    0.3386
+supports               0         0         0         0         0    0.7325         0         0         0         0
+through                0         0         0         0         0         0    0.5450         0         0         0
+trends                 0         0         0    0.3837         0         0         0    0.3498         0         0
