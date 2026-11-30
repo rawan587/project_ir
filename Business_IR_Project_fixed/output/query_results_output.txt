@@ -1,0 +1,38 @@
+Query: customer service
+Type: phrase
+Matching documents: d1, d2, d5, d10
+Ranking: d1 (1.0000) > d2 (0.6147) > d5 (0.4159) > d10 (0.2875)
+
+Query: product development
+Type: phrase
+Matching documents: d7, d9
+Ranking: d9 (0.6970) > d7 (0.5387)
+
+Query: research and business
+Type: phrase
+Matching documents: d8
+Ranking: d8 (0.4800)
+
+Query: sales AND growth
+Type: boolean_and
+Matching documents: d3, d5, d7, d8
+Ranking: d5 (0.4847) > d3 (0.4395) > d8 (0.3240) > d7 (0.3067)
+
+Query: customer AND service
+Type: boolean_and
+Matching documents: d1, d2, d5, d10
+Ranking: d1 (1.0000) > d2 (0.6147) > d5 (0.4159) > d10 (0.2875)
+
+Query: customer AND NOT service
+Type: boolean_and_not
+Matching documents: d4, d7, d9
+Ranking: d9 (0.0949) > d4 (0.0850) > d7 (0.0844)
+
+Query: market AND NOT research
+Type: boolean_and_not
+Matching documents: (none)
+
+Query: sales AND growth AND NOT customer
+Type: boolean_and_not
+Matching documents: d3, d8
+Ranking: d3 (0.4395) > d8 (0.3240)
